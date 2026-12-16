@@ -132,7 +132,9 @@
     width: 190px; aspect-ratio: 9 / 16; display: block;
     border-radius: 16px; border: 1px solid #333; background: #000;
   }
-  .tutos figcaption { color: var(--muted); font-size: 13px; margin-top: 8px; text-align: center; }
+  .tutos figcaption { color: var(--muted); font-size: 13px; margin-top: 8px; text-align: center; line-height: 1.35; }
+  /* Pie de cada video: el problema (pregunta) en blanco y la función debajo, en gris. */
+  .tutos figcaption b { display: block; color: var(--fg); font-size: 14px; margin-bottom: 2px; }
   .sub { color: var(--muted); font-size: 15px; margin: -6px 0 12px; }
 
   h2 { font-size: 20px; margin: 40px 0 14px; scroll-margin-top: 16px; }
@@ -212,16 +214,18 @@
 
   <div class="shots" aria-label="Capturas de la app en el reloj">
     <figure><img src="img/reloj_marcador.png" alt="" loading="lazy"><figcaption data-i18n="cap1">Marcador y cronómetro</figcaption></figure>
+    <figure><img src="img/reloj_compartir.png" alt="" loading="lazy"><figcaption data-i18n="capShare">Comparte el resultado</figcaption></figure>
+    <figure><img src="img/reloj_estadisticas.png" alt="" loading="lazy"><figcaption data-i18n="cap5">Estadísticas</figcaption></figure>
+    <figure><img src="img/reloj_menu.png" alt="" loading="lazy"><figcaption data-i18n="capMenu">Menú principal</figcaption></figure>
     <figure><img src="img/reloj_historial.png" alt="" loading="lazy"><figcaption data-i18n="cap2">Historial</figcaption></figure>
     <figure><img src="img/reloj_detalle.png" alt="" loading="lazy"><figcaption data-i18n="cap3">Detalle del partido</figcaption></figure>
     <figure><img src="img/reloj_linea_de_tiempo.png" alt="" loading="lazy"><figcaption data-i18n="cap4">Línea de tiempo</figcaption></figure>
-    <figure><img src="img/reloj_estadisticas.png" alt="" loading="lazy"><figcaption data-i18n="cap5">Estadísticas</figcaption></figure>
   </div>
   <p class="hint" data-i18n="hint">Desliza para ver más →</p>
 
   <section class="demo" id="demo">
-    <h2 data-i18n="demoTitle">Míralo en acción</h2>
-    <p data-i18n="demoText">Así se registra un partido desde el reloj.</p>
+    <h2 data-i18n="demoTitle">Nadie cuenta los goles… y al final nadie se pone de acuerdo</h2>
+    <p data-i18n="demoText">Con GoalUX, tu reloj tiene la última palabra: llevas el marcador en plena cancha y el resultado ya no se discute.</p>
     <video id="demoVideo" controls playsinline preload="none" poster="video/v0_es.jpg" src="video/v0_es.mp4"></video>
   </section>
 
@@ -229,9 +233,9 @@
     <span>Cuando GoalUX salga para todos, se acaban las inscripciones. Los que entren
     ahora juegan primero y nos ayudan a darle forma.</span></div>
 
-  <h2 id="pasos-titulo" data-i18n="stepsTitle">Cómo entrar (2 minutos)</h2>
+  <h2 id="pasos-titulo" data-i18n="stepsTitle">Instálala en 2 minutos</h2>
   <div class="demo" style="margin-top: 0; margin-bottom: 18px;">
-    <p data-i18n="instVideo">Míralo paso a paso (50 segundos).</p>
+    <p data-i18n="instVideo">Míralo paso a paso (~50 segundos).</p>
     <video id="installVideo" controls playsinline preload="none" poster="video/instalar_es.jpg" src="video/instalar_es.mp4"></video>
   </div>
   <div id="pasos">
@@ -263,31 +267,34 @@
     </div>
   </div>
 
-  <h2 id="uso" data-i18n="usoTitle">Cómo se usa</h2>
-  <p class="sub" data-i18n="usoText">Un video corto por función. Desliza para ver todos.</p>
+  <h2 id="uso" data-i18n="usoTitle">Las discusiones de siempre, resueltas</h2>
+  <p class="sub" data-i18n="usoText">¿Te suena alguna? Dale play y mira cómo termina la discusión.</p>
+  <!-- Mismo orden en que se publican en redes (docs/lanzamiento/videos/dia_de_lanzamiento.md §0). -->
   <div class="tutos">
-    <figure><video data-tuto="1" controls playsinline preload="none" poster="video/v1_es.jpg" src="video/v1_es.mp4"></video><figcaption data-i18n="u1">Un toque no hace nada</figcaption></figure>
-    <figure><video data-tuto="2" controls playsinline preload="none" poster="video/v2_es.jpg" src="video/v2_es.mp4"></video><figcaption data-i18n="u2">Tus goles</figcaption></figure>
-    <figure><video data-tuto="3" controls playsinline preload="none" poster="video/v3_es.jpg" src="video/v3_es.mp4"></video><figcaption data-i18n="u3">Manda el resultado</figcaption></figure>
-    <figure><video data-tuto="4" controls playsinline preload="none" poster="video/v4_es.jpg" src="video/v4_es.mp4"></video><figcaption data-i18n="u4">Estadísticas</figcaption></figure>
-    <figure><video data-tuto="5" controls playsinline preload="none" poster="video/v5_es.jpg" src="video/v5_es.mp4"></video><figcaption data-i18n="u5">Línea de tiempo</figcaption></figure>
-    <figure><video data-tuto="6" controls playsinline preload="none" poster="video/v6_es.jpg" src="video/v6_es.mp4"></video><figcaption data-i18n="u6">Tarjetas y asistencias (Pro)</figcaption></figure>
-    <figure><video data-tuto="7" controls playsinline preload="none" poster="video/v7_es.jpg" src="video/v7_es.mp4"></video><figcaption data-i18n="u7">Modo botones</figcaption></figure>
+    <figure><video data-tuto="2" controls playsinline preload="none" poster="video/v2_es.jpg" src="video/v2_es.mp4"></video><figcaption data-i18n="u2"><b>¿Y cuántos goles metiste tú?</b>Tus goles se cuentan aparte</figcaption></figure>
+    <figure><video data-tuto="4" controls playsinline preload="none" poster="video/v4_es.jpg" src="video/v4_es.mp4"></video><figcaption data-i18n="u4"><b>¿Quién gana más seguido?</b>Partidos, goles y % de victorias</figcaption></figure>
+    <figure><video data-tuto="3" controls playsinline preload="none" poster="video/v3_es.jpg" src="video/v3_es.mp4"></video><figcaption data-i18n="u3"><b>¿Otra vez discutiendo cómo quedó?</b>Manda el resultado al grupo</figcaption></figure>
+    <figure><video data-tuto="5" controls playsinline preload="none" poster="video/v5_es.jpg" src="video/v5_es.mp4"></video><figcaption data-i18n="u5"><b>¿En qué minuto fue el gol?</b>La línea de tiempo te lo dice</figcaption></figure>
+    <figure><video data-tuto="6" controls playsinline preload="none" poster="video/v6_es.jpg" src="video/v6_es.mp4"></video><figcaption data-i18n="u6"><b>¿Esa jugada hay que guardarla?</b>Márcala con un toque (Pro)</figcaption></figure>
+    <figure><video data-tuto="1" controls playsinline preload="none" poster="video/v1_es.jpg" src="video/v1_es.mp4"></video><figcaption data-i18n="u1"><b>¿Y si lo tocas sin querer?</b>Un toque corto no suma nada</figcaption></figure>
+    <figure><video data-tuto="7" controls playsinline preload="none" poster="video/v7_es.jpg" src="video/v7_es.mp4"></video><figcaption data-i18n="u7"><b>¿No te gusta mantener presionado?</b>Usa los botones + y −</figcaption></figure>
   </div>
 
-  <h2 data-i18n="featTitle">Qué hace</h2>
+  <h2 data-i18n="featTitle">Qué resuelve</h2>
   <ul class="features">
-    <li data-i18n="f1"><b>Marcador y tus goles</b> <span>— suma con un toque, en plena cancha.</span></li>
-    <li data-i18n="f2"><b>Cronómetro del partido</b> <span>— sigue corriendo aunque se apague la pantalla o se cierre la app.</span></li>
-    <li data-i18n="f3"><b>Línea de tiempo</b> <span>— goles, asistencias y jugadas con el minuto exacto.</span></li>
-    <li data-i18n="f4"><b>Historial y estadísticas</b> <span>— partidos jugados, goles y % de victorias, guardados en la nube.</span></li>
-    <li data-i18n="f5"><b>App de celular</b> <span>— tu cuenta y GoalUX Pro, que puedes probar gratis.</span></li>
+    <li data-i18n="f1"><b>Marcador en tu muñeca</b> <span>— mantén presionado para sumar; nadie pierde la cuenta.</span></li>
+    <li data-i18n="f6"><b>Comparte el resultado</b> <span>— envía la imagen del partido al celular y súbela a WhatsApp, Instagram o TikTok. Se acabó la discusión en el chat.</span></li>
+    <li data-i18n="f7"><b>Tus goles, aparte</b> <span>— nadie se suma goles que no metió.</span></li>
+    <li data-i18n="f2"><b>Cronómetro que no se detiene</b> <span>— sigue aunque se apague la pantalla o se cierre la app.</span></li>
+    <li data-i18n="f3"><b>Línea de tiempo</b> <span>— el minuto exacto de cada gol, para encontrarlo en la grabación.</span></li>
+    <li data-i18n="f4"><b>Historial y estadísticas</b> <span>— partidos, goles, % de victorias y rachas, guardados en la nube.</span></li>
+    <li data-i18n="f5"><b>App de celular</b> <span>— tu cuenta y GoalUX Pro, con prueba gratis.</span></li>
   </ul>
 
   <h2 data-i18n="reqTitle">Qué necesitas</h2>
   <div class="req">
-    <div data-i18n="r1">📱 Celular Android<small>con Google Play</small></div>
-    <div data-i18n="r2">⌚ Reloj Wear OS<small>opcional: Galaxy Watch, Pixel Watch, Xiaomi, etc.</small></div>
+    <div data-i18n="r1">📱 Celular Android 7.0 o superior<small>con Google Play</small></div>
+    <div data-i18n="r2">⌚ Reloj Wear OS 3 o superior<small>con Google Play. Con él registras el partido en tiempo real.</small></div>
     <div data-i18n="r3">🔑 Cuenta de Google<small>la misma del Play Store</small></div>
   </div>
 
@@ -299,8 +306,9 @@
   </details>
   <details>
     <summary data-i18n="q2">¿Necesito reloj sí o sí?</summary>
-    <p data-i18n="a2">No. Puedes probar la app del celular sin reloj. El registro del partido
-      en la cancha es la parte del reloj.</p>
+    <p data-i18n="a2">Para registrar tus partidos en tiempo real, sí: esa es la parte principal
+      de GoalUX. Sin reloj puedes probar la app del celular (tu cuenta y Pro), pero no
+      registrar en la cancha.</p>
   </details>
   <details>
     <summary data-i18n="q3">Play dice "no disponible" o no encuentro la app</summary>
@@ -309,10 +317,11 @@
       vuelve a intentarlo.</p>
   </details>
   <details>
-    <summary data-i18n="q4">¿Por qué tengo que quedarme en el grupo?</summary>
-    <p data-i18n="a4">Google pide que la app se pruebe durante varias semanas antes de
-      publicarla para todos, y solo cuenta a quienes siguen en el grupo. Si sales
-      antes, tu prueba deja de contar.</p>
+    <summary data-i18n="q4">¿Por qué quedarme 30 días en el grupo?</summary>
+    <p data-i18n="a4">Es la mejor forma de apoyar a GoalUX. Es una app hecha por un desarrollador
+      independiente, y Google solo la publica para todos cuando personas reales la han
+      probado al menos 14 días seguidos. Si te quedas 30 días, tu prueba cuenta de sobra
+      y nos ayudas a llegar al lanzamiento. ¡Gracias por jugar en nuestro equipo!</p>
   </details>
   <details>
     <summary data-i18n="q5">¿Qué pasa cuando GoalUX salga para todos?</summary>
@@ -345,16 +354,21 @@
       a5: 'Sigues con la app instalada y te llegan las actualizaciones desde Google Play, como cualquier app. Te avisaremos por correo, a través del grupo.',
       cap1: 'Marcador y cronómetro', cap2: 'Historial', cap3: 'Detalle del partido',
       cap4: 'Línea de tiempo', cap5: 'Estadísticas',
-      demoTitle: 'Míralo en acción',
-      demoText: 'Así se registra un partido desde el reloj.',
-      instVideo: 'Míralo paso a paso (50 segundos).',
-      usoTitle: 'Cómo se usa',
-      usoText: 'Un video corto por función. Desliza para ver todos.',
-      u1: 'Un toque no hace nada', u2: 'Tus goles', u3: 'Manda el resultado',
-      u4: 'Estadísticas', u5: 'Línea de tiempo', u6: 'Tarjetas y asistencias (Pro)',
-      u7: 'Modo botones',
+      capShare: 'Comparte el resultado', capMenu: 'Menú principal',
+      demoTitle: 'Nadie cuenta los goles… y al final nadie se pone de acuerdo',
+      demoText: 'Con GoalUX, tu reloj tiene la última palabra: llevas el marcador en plena cancha y el resultado ya no se discute.',
+      instVideo: 'Míralo paso a paso (~50 segundos).',
+      usoTitle: 'Las discusiones de siempre, resueltas',
+      usoText: '¿Te suena alguna? Dale play y mira cómo termina la discusión.',
+      u2: '<b>¿Y cuántos goles metiste tú?</b>Tus goles se cuentan aparte',
+      u4: '<b>¿Quién gana más seguido?</b>Partidos, goles y % de victorias',
+      u3: '<b>¿Otra vez discutiendo cómo quedó?</b>Manda el resultado al grupo',
+      u5: '<b>¿En qué minuto fue el gol?</b>La línea de tiempo te lo dice',
+      u6: '<b>¿Esa jugada hay que guardarla?</b>Márcala con un toque (Pro)',
+      u1: '<b>¿Y si lo tocas sin querer?</b>Un toque corto no suma nada',
+      u7: '<b>¿No te gusta mantener presionado?</b>Usa los botones + y −',
       hint: 'Desliza para ver más →',
-      stepsTitle: 'Cómo entrar (2 minutos)',
+      stepsTitle: 'Instálala en 2 minutos',
       s1t: 'Únete al grupo de testers',
       s1p: 'Con la cuenta de Google de tu Play Store. Toca el botón <b>"Unirse al grupo"</b>, arriba junto al nombre. Si abajo dice "no tienes permiso para ver este contenido", es normal: las conversaciones solo las ven los miembros.',
       s1b: 'Unirme al grupo',
@@ -365,25 +379,27 @@
       s3p: 'Desde Google Play, primero en tu reloj Wear OS y luego en tu celular. Al tocar <b>Instalar</b>, elige el dispositivo.',
       s3b: 'Abrir en Google Play',
       ask: '🙏 <b>Lo único que pedimos:</b> quédate en el grupo al menos <b>30 días</b> y úsala en tus partidos. Cuéntanos qué tal en <a href="https://docs.google.com/forms/d/e/1FAIpQLSd2TGA-0vKAUDWNwO38JtcZhU98t2A5yXnjEwQaXaTBIRtYxA/viewform" target="_blank" rel="noopener">este formulario de 2 minutos</a> o escríbenos a <a href="mailto:goaluxapp@gmail.com?subject=GoalUX%20-%20feedback">goaluxapp@gmail.com</a>.',
-      featTitle: 'Qué hace',
-      f1: '<b>Marcador y tus goles</b> <span>— suma con un toque, en plena cancha.</span>',
-      f2: '<b>Cronómetro del partido</b> <span>— sigue corriendo aunque se apague la pantalla o se cierre la app.</span>',
-      f3: '<b>Línea de tiempo</b> <span>— goles, asistencias y jugadas con el minuto exacto.</span>',
-      f4: '<b>Historial y estadísticas</b> <span>— partidos jugados, goles y % de victorias, guardados en la nube.</span>',
-      f5: '<b>App de celular</b> <span>— tu cuenta y GoalUX Pro, que puedes probar gratis.</span>',
+      featTitle: 'Qué resuelve',
+      f1: '<b>Marcador en tu muñeca</b> <span>— mantén presionado para sumar; nadie pierde la cuenta.</span>',
+      f6: '<b>Comparte el resultado</b> <span>— envía la imagen del partido al celular y súbela a WhatsApp, Instagram o TikTok. Se acabó la discusión en el chat.</span>',
+      f7: '<b>Tus goles, aparte</b> <span>— nadie se suma goles que no metió.</span>',
+      f2: '<b>Cronómetro que no se detiene</b> <span>— sigue aunque se apague la pantalla o se cierre la app.</span>',
+      f3: '<b>Línea de tiempo</b> <span>— el minuto exacto de cada gol, para encontrarlo en la grabación.</span>',
+      f4: '<b>Historial y estadísticas</b> <span>— partidos, goles, % de victorias y rachas, guardados en la nube.</span>',
+      f5: '<b>App de celular</b> <span>— tu cuenta y GoalUX Pro, con prueba gratis.</span>',
       reqTitle: 'Qué necesitas',
-      r1: '📱 Celular Android<small>con Google Play</small>',
-      r2: '⌚ Reloj Wear OS<small>opcional: Galaxy Watch, Pixel Watch, Xiaomi, etc.</small>',
+      r1: '📱 Celular Android 7.0 o superior<small>con Google Play</small>',
+      r2: '⌚ Reloj Wear OS 3 o superior<small>con Google Play. Con él registras el partido en tiempo real.</small>',
       r3: '🔑 Cuenta de Google<small>la misma del Play Store</small>',
       faqTitle: 'Preguntas',
       q1: '¿Cuesta algo?',
       a1: 'No. La app es gratis, y dentro puedes activar una prueba gratis de Pro. No hace falta poner tarjeta.',
       q2: '¿Necesito reloj sí o sí?',
-      a2: 'No. Puedes probar la app del celular sin reloj. El registro del partido en la cancha es la parte del reloj.',
+      a2: 'Para registrar tus partidos en tiempo real, sí: esa es la parte principal de GoalUX. Sin reloj puedes probar la app del celular (tu cuenta y Pro), pero no registrar en la cancha.',
       q3: 'Play dice "no disponible" o no encuentro la app',
       a3: 'Revisa que te uniste al grupo y activaste la prueba con la misma cuenta de Google del Play Store. Si acabas de unirte, espera 10–15 minutos y vuelve a intentarlo.',
-      q4: '¿Por qué tengo que quedarme en el grupo?',
-      a4: 'Google pide que la app se pruebe durante varias semanas antes de publicarla para todos, y solo cuenta a quienes siguen en el grupo. Si sales antes, tu prueba deja de contar.',
+      q4: '¿Por qué quedarme 30 días en el grupo?',
+      a4: 'Es la mejor forma de apoyar a GoalUX. Es una app hecha por un desarrollador independiente, y Google solo la publica para todos cuando personas reales la han probado al menos 14 días seguidos. Si te quedas 30 días, tu prueba cuenta de sobra y nos ayudas a llegar al lanzamiento. ¡Gracias por jugar en nuestro equipo!',
       privacy: 'Privacidad', terms: 'Términos'
     },
     en: {
@@ -401,16 +417,21 @@
       a5: 'You keep the app installed and get updates from Google Play like any other app. We\'ll let you know by email, through the group.',
       cap1: 'Scoreboard and timer', cap2: 'History', cap3: 'Match details',
       cap4: 'Timeline', cap5: 'Stats',
-      demoTitle: 'See it in action',
-      demoText: 'This is how you log a match from your watch.',
-      instVideo: 'Watch it step by step (40 seconds).',
-      usoTitle: 'How to use it',
-      usoText: 'One short video per feature. Swipe to see them all.',
-      u1: 'A quick tap does nothing', u2: 'Your goals', u3: 'Send the result',
-      u4: 'Stats', u5: 'Timeline', u6: 'Cards and assists (Pro)',
-      u7: 'Button mode',
+      capShare: 'Share the result', capMenu: 'Main menu',
+      demoTitle: 'Nobody counts the goals… so in the end nobody agrees',
+      demoText: 'With GoalUX, your watch has the final say: keep score mid-game, and the result is no longer up for debate.',
+      instVideo: 'Watch it step by step (~40 seconds).',
+      usoTitle: 'The same old arguments, settled',
+      usoText: 'Sound familiar? Hit play and see how the argument ends.',
+      u2: '<b>How many goals were yours?</b>Your goals, counted separately',
+      u4: '<b>Who wins more often?</b>Matches, goals and win rate',
+      u3: '<b>Arguing about the score again?</b>Send the result to the group',
+      u5: '<b>When was that goal?</b>The timeline tells you',
+      u6: '<b>Gotta save that play?</b>Mark it with one tap (Pro)',
+      u1: '<b>Bumped it by accident?</b>A quick tap adds nothing',
+      u7: '<b>Don\'t like holding?</b>Use the + and − buttons',
       hint: 'Swipe to see more →',
-      stepsTitle: 'How to join (2 minutes)',
+      stepsTitle: 'Install it in 2 minutes',
       s1t: 'Join the testers group',
       s1p: 'Use the Google account of your Play Store. Tap the <b>"Join group"</b> button at the top, next to the name. If it says "You don\'t have permission to access this content" below, that is normal: only members can see the conversations.',
       s1b: 'Join the group',
@@ -421,25 +442,27 @@
       s3p: 'From Google Play: first on your Wear OS watch, then on your phone. When you tap <b>Install</b>, pick the device.',
       s3b: 'Open in Google Play',
       ask: '🙏 <b>All we ask:</b> stay in the group for at least <b>30 days</b> and use it in your matches. Tell us how it went in <a href="https://docs.google.com/forms/d/e/1FAIpQLSd2TGA-0vKAUDWNwO38JtcZhU98t2A5yXnjEwQaXaTBIRtYxA/viewform" target="_blank" rel="noopener">this 2-minute form</a> or write to us at <a href="mailto:goaluxapp@gmail.com?subject=GoalUX%20-%20feedback">goaluxapp@gmail.com</a>.',
-      featTitle: 'What it does',
-      f1: '<b>Score and your goals</b> <span>— add them with one tap, mid-game.</span>',
-      f2: '<b>Match timer</b> <span>— keeps running even if the screen turns off or the app closes.</span>',
-      f3: '<b>Timeline</b> <span>— goals, assists and plays with the exact minute.</span>',
-      f4: '<b>History and stats</b> <span>— matches played, goals and win rate, saved in the cloud.</span>',
-      f5: '<b>Phone app</b> <span>— your account and GoalUX Pro, which you can try for free.</span>',
+      featTitle: 'What it solves',
+      f1: '<b>The score on your wrist</b> <span>— press and hold to add a goal; nobody loses count.</span>',
+      f6: '<b>Share the result</b> <span>— send the match image to your phone and post it on WhatsApp, Instagram or TikTok. No more arguing in the group chat.</span>',
+      f7: '<b>Your goals, tracked separately</b> <span>— nobody claims goals they didn\'t score.</span>',
+      f2: '<b>A timer that doesn\'t stop</b> <span>— keeps running even if the screen turns off or the app closes.</span>',
+      f3: '<b>Timeline</b> <span>— the exact minute of every goal, so you can find it in the recording.</span>',
+      f4: '<b>History and stats</b> <span>— matches, goals, win rate and streaks, saved in the cloud.</span>',
+      f5: '<b>Phone app</b> <span>— your account and GoalUX Pro, with a free trial.</span>',
       reqTitle: 'What you need',
-      r1: '📱 Android phone<small>with Google Play</small>',
-      r2: '⌚ Wear OS watch<small>optional: Galaxy Watch, Pixel Watch, Xiaomi, etc.</small>',
+      r1: '📱 Android 7.0 or newer phone<small>with Google Play</small>',
+      r2: '⌚ Wear OS 3 or newer watch<small>with Google Play. It\'s how you log the match in real time.</small>',
       r3: '🔑 Google account<small>the same one as your Play Store</small>',
       faqTitle: 'Questions',
       q1: 'Does it cost anything?',
       a1: 'No. The app is free, and inside it you can start a free Pro trial. No card needed.',
       q2: 'Do I need a watch?',
-      a2: 'No. You can try the phone app without a watch. Logging matches on the pitch is the watch part.',
+      a2: 'To log your matches in real time, yes: that\'s the core of GoalUX. Without a watch you can try the phone app (your account and Pro), but not log matches on the pitch.',
       q3: 'Play says "not available" or I can\'t find the app',
       a3: 'Check that you joined the group and became a tester with the same Google account as your Play Store. If you just joined, wait 10–15 minutes and try again.',
-      q4: 'Why do I have to stay in the group?',
-      a4: 'Google asks for the app to be tested for several weeks before it\'s released to everyone, and only counts people who are still in the group. If you leave early, your test stops counting.',
+      q4: 'Why stay in the group for 30 days?',
+      a4: 'It\'s the best way to support GoalUX. It\'s made by an independent developer, and Google only releases it to everyone once real people have tested it for at least 14 days in a row. If you stay 30 days, your test counts with room to spare and you help us reach launch. Thanks for playing on our team!',
       privacy: 'Privacy', terms: 'Terms'
     }
   };
